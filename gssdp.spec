@@ -11,10 +11,10 @@
 Summary:	Implements resource discovery and announcement over SSDP
 Name:		gssdp
 Version:	1.6.6
-Release:	1
+Release:	2
 License:	GPLv2+
 Group:		Development/Other
-Url:		https://www.gupnp.org/sources/gssdp/
+Url:		https://wiki.gnome.org/Projects/GUPnP
 Source0:	http://ftp.gnome.org/pub/GNOME/sources/gssdp/%{url_ver}/%{name}-%{version}.tar.xz
 
 BuildRequires:	pkgconfig(gobject-introspection-1.0)
